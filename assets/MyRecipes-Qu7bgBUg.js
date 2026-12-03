@@ -1,0 +1,1 @@
+export{t as MyRecipes,n as default}from"./MyRecipes-CDG3dGN7.js";
