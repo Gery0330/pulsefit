@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PulseFit</title>
+    <meta name="description" content="Free fitness training app with guided workouts, animated exercises, timers and progress tracking. Installs on your phone and works offline." />
+    <meta name="theme-color" content="#090c0b" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="PulseFit" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-startup-image" href="./splash/750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1242x2208.png" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1206x2622.png" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1320x2868.png" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1260x2736.png" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1536x2048.png" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1668x2388.png" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/2048x2732.png" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" />
+    <script>
+      // Apply the saved theme before first paint so there is no flash.
+      try {
+        if (JSON.parse(localStorage.getItem('pulsefit')).settings.theme === 'light') {
+          document.documentElement.dataset.theme = 'light';
+          document.querySelector('meta[name=theme-color]').content = '#f1f4ef';
+        }
+      } catch {}
+    </script>
+    <style>html{background:#090c0b}html[data-theme=light]{background:#f1f4ef}#boot{place-items:center;display:grid;position:fixed;inset:0}#boot path{stroke-dasharray:1;animation:1.2s ease-in-out infinite draw}@keyframes draw{0%{stroke-dashoffset:1px}60%,to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){#boot path{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-BcmpOSVe.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/format-M7AtY8Im.js">
+    <link rel="modulepreload" crossorigin href="./assets/react-dom-DKpreRN7.js">
+    <link rel="modulepreload" crossorigin href="./assets/Install-DH9ocrI_.js">
+    <link rel="modulepreload" crossorigin href="./assets/exercises-KrB0Jb16.js">
+    <link rel="modulepreload" crossorigin href="./assets/stats-DwA9kVYi.js">
+    <link rel="modulepreload" crossorigin href="./assets/plans-BB9cWI3N.js">
+    <link rel="modulepreload" crossorigin href="./assets/App-DSyG7VW0.js">
+    <link rel="modulepreload" crossorigin href="./assets/reminder-CycJ5m1d.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-5OnJ7fPi.css">
+  </head>
+  <body>
+    <div id="root">
+      <!-- Splash: replaced as soon as React renders -->
+      <div id="boot" role="status" aria-label="Loading PulseFit">
+        <svg width="112" height="112" viewBox="0 0 100 100" aria-hidden="true">
+          <path pathLength="1" d="M14 54h16l10-28 18 50 11-34 5 12h12" fill="none" stroke="#9fd400" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+    </div>
+    <noscript>PulseFit needs JavaScript to run.</noscript>
+  </body>
+</html>
