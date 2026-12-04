@@ -1,1 +1,0 @@
-export{t as MyRecipes,n as default}from"./MyRecipes-DnJl-SI-.js";
