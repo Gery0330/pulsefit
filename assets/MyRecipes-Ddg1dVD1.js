@@ -1,1 +1,0 @@
-export{t as MyRecipes,n as default}from"./MyRecipes-B70C9P0s.js";
